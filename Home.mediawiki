@@ -1,0 +1,3 @@
+Welcome to the 8-bit-computer wiki!
+
+This repository has the documentation of each module of an 8 bit computer along with its circuits and schematics.
